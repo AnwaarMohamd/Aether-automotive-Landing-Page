@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHER | Experience the Unseen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AETHER</div>
+        <ul class="nav-links">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="#reviews">Legacy</a></li>
+        </ul>
+        <button class="cta-nav">Inquire</button>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active"
+                style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=2000')">
+            </div>
+            <div class="slide"
+                style="background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=2000')">
+            </div>
+            <div class="slide"
+                style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=2000')">
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="fade-up">Beyond the Horizon</h1>
+            <p class="fade-up-delay">True freedom isn't found in speed. It's found in the silence between the curves.
+            </p>
+            <a href="#" class="btn-primary fade-up-delay2">Begin the Journey</a>
+        </div>
+    </section>
+
+    
+    <div class="auth-overlay" id="authModal">
+        <div class="auth-card">
+            <button class="close-auth">&times;</button>
+            <div class="auth-tabs">
+                <button class="tab-btn active" onclick="switchAuth('login')">Login</button>
+                <button class="tab-btn" onclick="switchAuth('register')">Register</button>
+            </div>
+            <form id="loginForm" class="auth-form">
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn-primary">Enter the Future</button>
+            </form>
+        </div>
+    </div>
+
+
+    <section class="why-us">
+        <div class="container">
+            <div class="glass-card">
+                <h3>Sculpted Air</h3>
+                <p>Every line is a dialogue with the wind, crafted for pure emotion.</p>
+            </div>
+            <div class="glass-card">
+                <h3>Intuitive Soul</h3>
+                <p>Technology that vanishes, leaving only the joy of the drive.</p>
+            </div>
+            <div class="glass-card">
+                <h3>Infinite Light</h3>
+                <p>Ambient horizons that adapt to your pulse and your path.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience" id="experience">
+        <div class="parallax-bg"></div>
+        <div class="exp-content">
+            <h2>The Art of Motion</h2>
+            <p>We don't build machines. We capture moments of light and velocity.</p>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="testimonial-container">
+            <div class="testimonial-slide active">
+                <p>"Driving an Aether isn't traveling. It's waking up."</p>
+                <span>— Julian V., Architect</span>
+            </div>
+            <div class="testimonial-slide">
+                <p>"The first time I felt the road breathe back at me."</p>
+                <span>— Elena S., Designer</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="vision" id="vision">
+        <div class="vision-grid">
+            <div class="vision-text">
+                <h2>Our Vision</h2>
+                <p>The future isn't steel and circuits. It's the feeling of a sunbeam on a quiet road at dawn. Aether is
+                    the bridge to that moment.</p>
+            </div>
+            <div class="vision-img"></div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="stat-item">
+            <span class="stat-number" data-target="2.1">0</span><s>s</s>
+            <p>0-100 km/h</p>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="650">0</span><s>km</s>
+            <p>Range</p>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-target="1020">0</span><s>hp</s>
+            <p>Peak Power</p>
+        </div>
+    </section>
+    <div id="progress-container">
+    <div id="progress-bar"></div>
+</div>
+
+<div class="cursor"></div>
+<div class="cursor-follower"></div>
+
+<section class="configurator" id="config">
+    <div class="config-container">
+        <div class="config-image">
+            <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=1200" id="car-display" alt="Car">
+        </div>
+        <div class="config-controls">
+            <h2>Personalize Your Aether</h2>
+            <p>Select a finish that matches your soul's velocity.</p>
+            <div class="color-options">
+                <div class="color-btn active" data-color="Obsidian" data-img="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=1200" style="background: #1a1a1a;"></div>
+                <div class="color-btn" data-color="Frozen White" data-img="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=1200" style="background: #e0e0e0;"></div>
+                <div class="color-btn" data-color="Electric Red" data-img="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=1200" style="background: #b31800;"></div>
+            </div>
+            <h3 id="color-name">Obsidian Black</h3>
+        </div>
+    </div>
+</section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">AETHER</div>
+            <div class="footer-bottom">
+                &copy; 2026 Aether Motions. Designed for the soul.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
